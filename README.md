@@ -7,6 +7,15 @@ The goal was to improve the transient response of a unity-feedback system while 
 - Percent overshoot: **PO < 10%**
 - 5% settling time: **Ts(5%) < 0.15 s**
 
+## What to Look At
+
+- `matlab/` - MATLAB scripts for uncompensated response, compensator design, ideal compensated response, and standard-resistor verification.
+- `simulink/` - Simulink verification notes and model context.
+- `docs/Control_Systems_Final_Project.pdf` - Full course project report.
+- `assets/control_systems_figures/figure_08_compensated_step_response.png` - Final MATLAB compensated response.
+- `assets/control_systems_figures/figure_14_simulink_standard_resistor_response.png` - Practical standard-resistor Simulink verification.
+- `assets/control_systems_figures/figure_17_compensated_scope_response.png` - Experimental oscilloscope response after compensation.
+
 ## Project summary
 
 The plant was modeled as:
